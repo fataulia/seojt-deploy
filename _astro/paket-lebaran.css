@@ -1,0 +1,457 @@
+/* Paket Lebaran 2026 Section & Table Styles */
+.btn-lebaran {
+  background: linear-gradient(135deg, #059669, #047857);
+  color: #fff;
+  border: 2px solid #f59e0b;
+  box-shadow: 0 4px 12px rgb(5 150 105 / 0.3);
+}
+
+.btn-lebaran:hover {
+  background: linear-gradient(135deg, #047857, #065f46);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgb(5 150 105 / 0.4);
+}
+
+.lebaran-section {
+  background: linear-gradient(180deg, #ecfdf5 0%, #f0fdf4 50%, #ffffff 100%);
+  border-top: 4px solid #059669;
+  border-bottom: 1px solid #d1fae5;
+  padding: 4rem 0;
+}
+
+.lebaran-header {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 2.5rem;
+}
+
+.lebaran-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: linear-gradient(135deg, #065f46, #047857);
+  color: #fef3c7;
+  border: 1px solid #f59e0b;
+  padding: 0.375rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+.lebaran-header h2 {
+  color: #064e3b;
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.lebaran-header p {
+  color: #374151;
+  font-size: 1rem;
+  margin-bottom: 0;
+}
+
+/* Responsive Card Grid */
+.lebaran-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.lebaran-card {
+  position: relative;
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  background: #fff;
+  border: 2px solid #d1fae5;
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgb(6 78 59 / 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+  container-type: inline-size;
+}
+
+.lebaran-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgb(6 78 59 / 0.14);
+  border-color: #10b981;
+}
+
+.lebaran-card > img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background: #f9fafb;
+  padding: 0.75rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.lebaran-card > header {
+  padding: 1.125rem 1.25rem 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.lebaran-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.lebaran-trans {
+  display: inline-block;
+  background: #ecfdf5;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+  padding: 0.15rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.lebaran-ev-tag {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 1px solid #bfdbfe;
+  padding: 0.15rem 0.6rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.lebaran-card > header h3 {
+  font-size: 1.125rem;
+  color: #111827;
+  margin: 0;
+  line-height: 1.35;
+}
+
+.lebaran-prices {
+  margin: 0;
+  padding: 0.75rem 1.25rem 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.lebaran-price-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  background: #f9fafb;
+  border-radius: 0.5rem;
+  border: 1px solid #f3f4f6;
+}
+
+.lebaran-price-row dt {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #4b5563;
+}
+
+.lebaran-price-row dd {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #065f46;
+  white-space: nowrap;
+}
+
+.lebaran-card > footer {
+  padding: 0 1.25rem 1.25rem;
+}
+
+.lebaran-card > footer .btn {
+  width: 100%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+/* Fullbook State */
+.lebaran-card.is-fullbook {
+  border-color: #e5e7eb;
+  background: #fafafa;
+}
+
+.lebaran-card.is-fullbook > img {
+  opacity: 0.6;
+  filter: grayscale(40%);
+}
+
+.lebaran-fullbook-stamp {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: #0f766e;
+  color: #fff;
+  padding: 0.35rem 0.9rem;
+  border-radius: 0.375rem;
+  font-size: 0.8125rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 10px rgb(15 118 110 / 0.35);
+  z-index: 2;
+}
+
+.lebaran-fullbook-note {
+  padding: 0.75rem 1.25rem 1rem;
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.875rem;
+}
+
+.lebaran-fullbook-note strong {
+  color: #0f766e;
+}
+
+.btn-muted {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.btn-muted:hover {
+  background: #d1d5db;
+  color: #111827;
+}
+
+.lebaran-footnote {
+  margin-top: 2rem;
+  padding: 1.125rem 1.5rem;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-left: 4px solid #f59e0b;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.lebaran-footnote p {
+  margin: 0;
+  color: #78350f;
+  font-size: 0.9375rem;
+}
+
+/* Pricing Page Table (Responsive with Container Queries) */
+.lebaran-pricelist-box {
+  background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 100%);
+  border: 2px solid #10b981;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.lebaran-pricelist-box h2 {
+  margin-top: 0 !important;
+  color: #064e3b;
+}
+
+.lebaran-table-wrapper {
+  overflow: auto;
+  max-inline-size: 100%;
+  margin: 1.25rem 0;
+  border-radius: 0.5rem;
+  box-shadow: var(--shadow-md);
+  container-type: inline-size;
+}
+
+.lebaran-table-wrapper:focus-visible {
+  outline: 2px solid #059669;
+  outline-offset: 2px;
+}
+
+.lebaran-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  background: #fff;
+  --label-2: "Transmisi";
+  --label-3: "5 Hari";
+  --label-4: "7 Hari";
+  --label-5: "10 Hari";
+  --label-6: "Booking";
+}
+
+.lebaran-table caption {
+  text-align: left;
+  font-weight: 700;
+  font-size: 0.9375rem;
+  color: #065f46;
+  padding: 0.75rem 1rem;
+  background: #d1fae5;
+  border-bottom: 1px solid #a7f3d0;
+}
+
+.lebaran-table thead {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  background: #065f46;
+  color: #fff;
+}
+
+.lebaran-table th,
+.lebaran-table td {
+  padding: 0.875rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 0.9rem;
+}
+
+.lebaran-table tbody th {
+  font-weight: 700;
+  color: #111827;
+  background: #fff;
+}
+
+.lebaran-table tbody tr:last-child th,
+.lebaran-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.lebaran-table tbody tr:hover th,
+.lebaran-table tbody tr:hover td {
+  background: #f0fdf4;
+}
+
+.lebaran-table tbody tr.row-fullbook th,
+.lebaran-table tbody tr.row-fullbook td {
+  background: #f9fafb;
+  color: #6b7280;
+}
+
+.lebaran-badge-fullbook {
+  display: inline-block;
+  background: #0f766e;
+  color: #fff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.lebaran-price-cell {
+  font-weight: 700;
+  color: #065f46;
+  white-space: nowrap;
+}
+
+.btn-lebaran-sm {
+  display: inline-block;
+  padding: 0.45rem 0.85rem;
+  background: #059669;
+  color: #fff;
+  border-radius: 0.375rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.btn-lebaran-sm:hover {
+  background: #047857;
+  color: #fff;
+}
+
+@container (width < 600px) {
+  .lebaran-table,
+  .lebaran-table thead,
+  .lebaran-table tbody,
+  .lebaran-table tr,
+  .lebaran-table th,
+  .lebaran-table td {
+    display: block;
+  }
+
+  .lebaran-table thead {
+    display: none;
+  }
+
+  .lebaran-table tr {
+    margin-block-end: 1rem;
+    border: 1px solid #d1fae5;
+    border-radius: 0.5rem;
+    overflow: hidden;
+    background: #fff;
+  }
+
+  .lebaran-table tbody th {
+    position: sticky;
+    inset-block-start: 0;
+    z-index: 2;
+    background: #ecfdf5;
+    color: #064e3b;
+    border-bottom: 1px solid #a7f3d0;
+  }
+
+  .lebaran-table td {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.625rem 0.875rem;
+  }
+
+  .lebaran-table td:nth-child(2)::before {
+    content: var(--label-2) ": ";
+    font-weight: 600;
+    color: #4b5563;
+  }
+
+  .lebaran-table td:nth-child(3)::before {
+    content: var(--label-3) ": ";
+    font-weight: 600;
+    color: #4b5563;
+  }
+
+  .lebaran-table td:nth-child(4)::before {
+    content: var(--label-4) ": ";
+    font-weight: 600;
+    color: #4b5563;
+  }
+
+  .lebaran-table td:nth-child(5)::before {
+    content: var(--label-5) ": ";
+    font-weight: 600;
+    color: #4b5563;
+  }
+
+  .lebaran-table td:nth-child(6)::before {
+    content: var(--label-6) ": ";
+    font-weight: 600;
+    color: #4b5563;
+  }
+}
+
+@media (max-width: 768px) {
+  .lebaran-section {
+    padding: 2.5rem 0;
+  }
+
+  .lebaran-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .lebaran-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .lebaran-pricelist-box {
+    padding: 1rem;
+  }
+}
